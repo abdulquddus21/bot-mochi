@@ -1,6 +1,7 @@
 // pages/index.tsx - YANGI VERSION
 import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
+import Image from 'next/image';
 import axios from 'axios';
 
 interface Anime {
@@ -223,10 +224,11 @@ export default function Home() {
                   >
                     {anime.image_url && (
                       <div className="relative w-full h-48 md:h-56 bg-gray-800">
-                        <img
+                        <Image
                           src={anime.image_url}
                           alt={anime.title}
-                          className="w-full h-full object-cover"
+                          layout="fill"
+                          objectFit="cover"
                         />
                       </div>
                     )}
@@ -364,10 +366,11 @@ export default function Home() {
                   >
                     {anime.image_url && (
                       <div className="relative w-full h-40 md:h-48 bg-gray-800">
-                        <img
+                        <Image
                           src={anime.image_url}
                           alt={anime.title}
-                          className="w-full h-full object-cover"
+                          layout="fill"
+                          objectFit="cover"
                         />
                       </div>
                     )}
@@ -406,7 +409,7 @@ export default function Home() {
                 <div className="bg-gray-900 border border-purple-500 rounded-lg p-6">
                   <h3 className="text-xl md:text-2xl font-bold text-yellow-300 mb-4">🎌 MochiTv.Uz Nima?</h3>
                   <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                    MochiTv.Uz - O'zbekistondagi eng yaxshi anime platformasi! Bu yerda siz 1000+ animeni topaolasiz, 
+                    MochiTv.Uz - O&apos;zbekistondagi eng yaxshi anime platformasi! Bu yerda siz 1000+ animeni topaolasiz, 
                     high quality-da tomosha qila olasiz va boshqalar bilan share qila olasiz.
                   </p>
                 </div>
@@ -414,7 +417,7 @@ export default function Home() {
                 <div className="bg-gray-900 border border-purple-500 rounded-lg p-6">
                   <h3 className="text-xl md:text-2xl font-bold text-cyan-300 mb-4">🤖 Mochi AI Nima?</h3>
                   <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                    Mochi AI - smart assistant bo'lib, anime qidirish, tavsiya olish va suhbatlashishda yordam beradi. 
+                    Mochi AI - smart assistant bo&apos;lib, anime qidirish, tavsiya olish va suhbatlashishda yordam beradi. 
                     AI texnologiyasi bilan powered, har doim yangi va savollarga javob berishga tayyor!
                   </p>
                 </div>
